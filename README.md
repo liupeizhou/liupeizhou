@@ -5,7 +5,7 @@
   <img src="assets/cover-zh.webp" alt="刘沛舟 · 种咖啡的 Ray · RoastAsia 品牌创始人 · 从云南出发，探索亚洲咖啡。" width="100%">
 </picture></a></p>
 
-[English](#english) · [个人官网](https://www.liupeizhou.com/) · [视频作品](https://www.liupeizhou.com/#films) · [实用工具](https://www.liupeizhou.com/#tools) · [联系我](https://www.liupeizhou.com/#links)
+[English](#user-content-english) · [个人官网](https://www.liupeizhou.com/) · [视频作品](https://www.liupeizhou.com/#films) · [实用工具](https://www.liupeizhou.com/#tools) · [联系我](https://www.liupeizhou.com/#links)
 
 我创立了 RoastAsia，把产地的故事拍成《保山咖啡练习簿》。从一颗鲜果讲起，看看处理、烘焙和冲煮怎样改变杯中的风味。
 
@@ -206,7 +206,7 @@ OPC 搭子获得 WaytoAGI × Enter.pro MiniCamp 第二期 OPC 创造营三等奖
 
 <img src="assets/roastasia.png" width="24" height="24" align="absmiddle" alt="">　微信公众号 **RoastAsiaCoffee**
 
-[liupeizhou@foxmail.com](mailto:liupeizhou@foxmail.com) · [电话与微信二维码](https://www.liupeizhou.com/#links) · [个人官网](https://www.liupeizhou.com/) · [回到顶部](#chinese)
+[liupeizhou@foxmail.com](mailto:liupeizhou@foxmail.com) · [电话与微信二维码](https://www.liupeizhou.com/#links) · [个人官网](https://www.liupeizhou.com/) · [回到顶部](#user-content-chinese)
 
 ---
 
@@ -217,7 +217,7 @@ OPC 搭子获得 WaytoAGI × Enter.pro MiniCamp 第二期 OPC 创造营三等奖
   <img src="assets/cover-en.webp" alt="Peizhou Liu · Ray · Coffee grower · Founder of RoastAsia · Exploring Asian coffee, starting in Yunnan." width="100%">
 </picture></a></p>
 
-[中文](#chinese) · [Website](https://www.liupeizhou.com/?lang=en) · [Films](https://www.liupeizhou.com/?lang=en#films) · [Tools](https://www.liupeizhou.com/?lang=en#tools) · [Contact](https://www.liupeizhou.com/?lang=en#links)
+[中文](#user-content-chinese) · [Website](https://www.liupeizhou.com/?lang=en) · [Films](https://www.liupeizhou.com/?lang=en#films) · [Tools](https://www.liupeizhou.com/?lang=en#tools) · [Contact](https://www.liupeizhou.com/?lang=en#links)
 
 I founded RoastAsia to share stories from coffee farms. In my Baoshan Coffee Notebook films, I follow the cherry from harvest to cup to see how processing, roasting and brewing shape its flavor.
 
@@ -371,4 +371,4 @@ A small internal team uses the system. I’m now deploying WorkBuddy agents to c
 
 <img src="assets/roastasia.png" width="24" height="24" align="absmiddle" alt="">　WeChat Official Account **RoastAsiaCoffee**
 
-[liupeizhou@foxmail.com](mailto:liupeizhou@foxmail.com) · [Phone and WeChat QR code](https://www.liupeizhou.com/?lang=en#links) · [Website](https://www.liupeizhou.com/?lang=en) · [Back to top](#english)
+[liupeizhou@foxmail.com](mailto:liupeizhou@foxmail.com) · [Phone and WeChat QR code](https://www.liupeizhou.com/?lang=en#links) · [Website](https://www.liupeizhou.com/?lang=en) · [Back to top](#user-content-english)
