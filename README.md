@@ -1,11 +1,6 @@
-<a name="chinese"></a>
+<p id="chinese"><a href="https://www.liupeizhou.com/"><img src="assets/cover-zh.webp" alt="刘沛舟 · 种咖啡的 Ray · RoastAsia 品牌创始人 · 从云南出发，探索亚洲咖啡。" width="1120" height="388"></a></p>
 
-<p><a href="https://www.liupeizhou.com/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover-zh.jpg">
-  <img src="assets/cover-zh.webp" alt="刘沛舟 · 种咖啡的 Ray · RoastAsia 品牌创始人 · 从云南出发，探索亚洲咖啡。" width="100%">
-</picture></a></p>
-
-[English](#user-content-english) · [个人官网](https://www.liupeizhou.com/) · [视频作品](https://www.liupeizhou.com/#films) · [实用工具](https://www.liupeizhou.com/#tools) · [联系我](https://www.liupeizhou.com/#links)
+[EN · English ↓](#user-content-english) · [英文独立页 ↗](https://github.com/liupeizhou/liupeizhou/blob/main/README.en.md) · [个人官网](https://www.liupeizhou.com/) · [视频作品](https://www.liupeizhou.com/#films) · [实用工具](https://www.liupeizhou.com/#tools) · [联系我](https://www.liupeizhou.com/#links)
 
 我创立了 RoastAsia，把产地的故事拍成《保山咖啡练习簿》。从一颗鲜果讲起，看看处理、烘焙和冲煮怎样改变杯中的风味。
 
@@ -156,7 +151,7 @@ OPC 搭子获得 WaytoAGI × Enter.pro MiniCamp 第二期 OPC 创造营三等奖
 
 我代表壹丁咖啡对接大运会组委会，把各场馆的服务需求和时间安排转成公司内部的执行计划，统筹供货、现场协调和问题反馈。
 
-[<img src="assets/chengdu-fisu.png" alt="国际大体联赛事档案" width="48%">](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) [<img src="assets/chengdu-coffee.png" alt="新华社报道" width="48%">](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html)
+[<img src="assets/chengdu-fisu.png" alt="国际大体联赛事档案" width="48%">](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) [<img src="assets/chengdu-coffee.png" alt="新华社关于壹丁咖啡在大运会场馆提供咖啡服务的报道" width="48%">](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html)
 
 [国际大体联 · 赛事档案](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) · [新华社 · 一杯咖啡的大运之旅](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html) · [21 世纪经济报道 · 成都大运会供应商](https://m.21jingji.com/article/20230803/herald/231c8c67f26db81d5409b3e242bbd84b.html)
 
@@ -210,16 +205,16 @@ OPC 搭子获得 WaytoAGI × Enter.pro MiniCamp 第二期 OPC 创造营三等奖
 
 ---
 
-<a name="english"></a>
+## English
 
 <p><a href="https://www.liupeizhou.com/?lang=en"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover-en.jpg">
   <img src="assets/cover-en.webp" alt="Peizhou Liu · Ray · Coffee grower · Founder of RoastAsia · Exploring Asian coffee, starting in Yunnan." width="100%">
 </picture></a></p>
 
-[中文](#user-content-chinese) · [Website](https://www.liupeizhou.com/?lang=en) · [Films](https://www.liupeizhou.com/?lang=en#films) · [Tools](https://www.liupeizhou.com/?lang=en#tools) · [Contact](https://www.liupeizhou.com/?lang=en#links)
+[中文 ↑](#user-content-chinese) · [Website](https://www.liupeizhou.com/?lang=en) · [Films](https://www.liupeizhou.com/?lang=en#films) · [Tools](https://www.liupeizhou.com/?lang=en#tools) · [Contact](https://www.liupeizhou.com/?lang=en#links)
 
-I founded RoastAsia to share stories from coffee farms. In my Baoshan Coffee Notebook films, I follow the cherry from harvest to cup to see how processing, roasting and brewing shape its flavor.
+I founded RoastAsia to share stories from coffee farms. In my Baoshan Coffee Notebook films, I follow coffee cherries from harvest to cup to see how processing, roasting and brewing shape its flavor.
 
 ## Projects
 
@@ -250,11 +245,11 @@ Can you compare the price of fresh coffee cherries with the price of green beans
 
 <img src="assets/opc.png" width="30" height="30" align="absmiddle" alt=""> &nbsp;**[OPC Dazi](https://www.opcdazi.com/)**<br>Cash flow planning and partner matching for solo founders.<br>Third prize · WaytoAGI × Enter.pro MiniCamp No. 2 · [Event page](https://www.waytoagi.com/zh/events/520)
 
-<img src="assets/workbuddy.png" width="30" height="30" align="absmiddle" alt=""> &nbsp;**[WorkBuddy NOVA Program](https://www.liupeizhou.com/nova/)**<br>My community application and a 90-day learning plan for Baoshan.
+<img src="assets/workbuddy.png" width="30" height="30" align="absmiddle" alt=""> &nbsp;**[WorkBuddy NOVA Program](https://www.liupeizhou.com/nova/)**<br>My application to the program and a 90-day plan for learning AI together in Baoshan.
 
 ## Field notes
 
-<img src="assets/roastasia.png" width="30" height="30" align="absmiddle" alt=""> &nbsp;**[RoastAsia](https://www.liupeizhou.com/?lang=en#roastasia)**<br>I work with coffee at origin in Baoshan, exploring how cherry processing, sourcing and roasting shape the cup. My Baoshan Coffee Notebook series turns those lessons into short films.
+<img src="assets/roastasia.png" width="30" height="30" align="absmiddle" alt=""> &nbsp;**[RoastAsia](https://www.liupeizhou.com/?lang=en#roastasia)**<br>In Baoshan, I explore how sourcing, processing and roasting affect the flavor of coffee. My Baoshan Coffee Notebook series turns those lessons into short films.
 
 <details>
 <summary><img src="assets/touyan.png" width="30" height="30" align="absmiddle" alt="">　<strong>Yunnan’s 2026 Rural Industry Leadership Program (Touyan)</strong></summary>
@@ -302,30 +297,30 @@ Founders log revenue, costs and savings to estimate how long their cash will las
 </details>
 
 <details>
-<summary><img src="assets/ding.png" width="30" height="30" align="absmiddle" alt="">　<strong>Ding’s Coffee, Chengdu · Assistant to the Chairman and Head of Store Operations</strong></summary>
+<summary><img src="assets/ding.png" width="30" height="30" align="absmiddle" alt="">　<strong>Ding's Coffee, Chengdu · Assistant to the Chairman and Head of Store Operations</strong></summary>
 
-2021.03 — 2026.01
+Mar 2021 – Jan 2026
 
-As Assistant to the Chairman and Head of Store Operations at Ding’s Coffee in Chengdu, I oversaw the cafés, sourcing and marketing. I coordinated supplies from Yunnan and helped establish a coffee farm and process cherries in Baoshan.
+As Assistant to the Chairman and Head of Store Operations at Ding's Coffee in Chengdu, I managed café operations, sourcing and marketing. I coordinated deliveries from Yunnan, helped set up a coffee production base in Baoshan and worked on coffee cherry processing.
 
-[Chengdu Games project](https://www.liupeizhou.com/?lang=en#chengdu)
+[Chengdu 2021 FISU World University Games · Coffee services](https://www.liupeizhou.com/?lang=en#chengdu)
 
 </details>
 
 <details>
-<summary><img src="assets/fisu.png" width="30" height="30" align="absmiddle" alt="">　<strong>Project Lead, Designated Coffee Service at the Chengdu World University Games</strong></summary>
+<summary><img src="assets/fisu.png" width="30" height="30" align="absmiddle" alt="">　<strong>Coffee Services Project Lead · Chengdu 2021 FISU World University Games</strong></summary>
 
-**Chengdu 2021 FISU World University Games** · 2023.07.28 — 08.08
+**Chengdu 2021 FISU World University Games** · 28 July – 8 August 2023
 
-Ding’s Coffee was a designated coffee supplier for the Games and the sole coffee brand for the supply operations I managed.
+Ding's Coffee was a designated coffee supplier for the Games. It was the only coffee brand supplied under the project I led.
 
-I represented Ding’s Coffee in discussions with the organizing committee. I turned venue requirements and schedules into an operating plan for our team, coordinated deliveries and resolved issues on site.
+I was the main point of contact between Ding's Coffee and the Games Organising Committee. I turned each venue’s service requirements and schedule into an operating plan for our team, coordinated deliveries and resolved issues on site.
 
-[<img src="assets/chengdu-fisu.png" alt="FISU event archive" width="48%">](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) [<img src="assets/chengdu-coffee.png" alt="Xinhua coverage" width="48%">](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html)
+[<img src="assets/chengdu-fisu.png" alt="FISU event archive" width="48%">](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) [<img src="assets/chengdu-coffee.png" alt="Xinhua coverage of Ding's Coffee at the Chengdu 2021 FISU World University Games" width="48%">](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html)
 
 [FISU event archive](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) · [Xinhua · Coffee at the Games](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html) · [21st Century Business Herald · Suppliers](https://m.21jingji.com/article/20230803/herald/231c8c67f26db81d5409b3e242bbd84b.html)
 
-The Games kept the 2021 name and took place in 2023.
+Originally scheduled for 2021, the Games took place in 2023 and kept their original name.
 
 </details>
 
