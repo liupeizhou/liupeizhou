@@ -41,7 +41,7 @@
 </details>
 </details>
 
-[个人网站](https://www.liupeizhou.com/) · 微信公众号 **RoastAsiaCoffee** · 微信视频号 [联系我获取名片](https://www.liupeizhou.com/#links)
+[个人网站](https://www.liupeizhou.com/) · 微信公众号 **RoastAsiaCoffee**
 
 ---
 
@@ -88,4 +88,4 @@ The bakery stopped using the dashboard after on-site testing. The WorkBuddy prot
 </details>
 </details>
 
-[Website](https://www.liupeizhou.com/) · WeChat Official Account **RoastAsiaCoffee** · WeChat Channels [Ask me for the channel link](https://www.liupeizhou.com/#links)
+[Website](https://www.liupeizhou.com/) · WeChat Official Account **RoastAsiaCoffee**
