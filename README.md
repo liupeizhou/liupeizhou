@@ -4,7 +4,15 @@
 
 **把 AI 带到地里、店里和课堂里。**
 
-我在成都做过咖啡采购，在云南保山参与筹建咖啡基地。现在，我用 AI 整理报价、开发农事工具，也用短片记录咖啡与人的故事。
+我创立了咖啡品牌 RoastAsia，在云南保山参与鲜果处理和咖啡产品开发。现在，我也为企业部署 AI 智能体，用短片记录咖啡与人的故事。
+
+### 近期工作
+
+**RoastAsia · 品牌创始人**  
+从保山的咖啡园到一杯手冲，我关注鲜果处理、原料采购和烘焙如何影响风味。我把这些经验整理成《保山咖啡练习簿》，用短片讲清楚一杯咖啡是怎么做出来的。
+
+**FDE · 企业现场部署**  
+在四川一家有 16 家门店的食品生产企业，我和门店、总部一起梳理了填报和跟进流程，把销售进度、任务分派和复购记录放进同一套跟踪系统。 销售跟踪系统已在企业内部小范围使用。我正在推进 WorkBuddy 全流程智能体部署，从收集报表、核实异常到分派工单、复核结果。
 
 ### 我的项目
 
@@ -22,24 +30,17 @@
 
 我在中山大学的市场营销与品牌运营专题研修班担任学习委员，陪 9 位同学打磨课前路演，把课程整理成 43 个模块，方便两个班的 123 位同学查阅。 [课程笔记](https://course.liupeizhou.com/)
 
+**成都壹丁咖啡 · 2021.03 — 2026.01**  
+在成都壹丁咖啡，我负责门店运营、原料采购和营销，协调云南产地供货，也参与了保山咖啡基地筹建和鲜果处理。
+
+**壹丁咖啡 · 成都大运会项目执行总负责人**  
+壹丁咖啡入选成都大运会指定咖啡供应商。在我负责的赛事供货范围内，壹丁是唯一的咖啡供应品牌。 我代表壹丁咖啡对接大运会组委会，把各场馆的服务需求和时间安排转成公司内部的执行计划，统筹供货、现场协调和问题反馈。
+
+[成都第 31 届世界大学生夏季运动会](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) · [新华社报道](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html) · [21 世纪经济报道](https://m.21jingji.com/article/20230803/herald/231c8c67f26db81d5409b3e242bbd84b.html)
+
 ### 实用工具
 
 [起号工作台](https://workbench.liupeizhou.com/) · [起号检核台](https://checkup.liupeizhou.com/) · [云咖瞭望](https://coffee.liupeizhou.com/) · [头雁政策通](https://tools.liupeizhou.com/sso/policy) · [头雁助教](https://tools.liupeizhou.com/assistant) · [五种时间](https://time.liupeizhou.com/)
-
-<details>
-<summary>企业现场部署</summary>
-
-在四川省南部县一家有 16 家门店的烘焙企业，我先梳理门店怎么填报、总部怎么跟进，再把生日蛋糕销售看板部署到现场，用样例数据逐步测试。
-
-看板能展示门店填报、销售进度、任务跟进和复购记录。后续的 WorkBuddy 原型用模拟数据串起报表收集、异常核实、工单分派和处理结果复核。
-
-<details>
-<summary>测试与上线记录</summary>
-
-生日蛋糕看板完成了现场部署测试，企业在测试后没有继续使用。WorkBuddy 中台尚未接入生产系统，四店 30 天试点仍处于方案阶段。
-
-</details>
-</details>
 
 [个人网站](https://www.liupeizhou.com/) · 微信公众号 **RoastAsiaCoffee**
 
@@ -51,7 +52,15 @@
 
 **I use AI on farms, in shops and in the classroom.**
 
-I sourced coffee in Chengdu and helped set up a coffee farm in Baoshan, Yunnan. Today I build tools for comparing coffee prices and planning farm work. I also make short films about coffee and the people behind it.
+I founded RoastAsia, a coffee brand rooted in Baoshan, Yunnan. I also deploy AI agents for businesses and make short films about coffee and the people behind it.
+
+### Current work
+
+**RoastAsia · Founder**  
+I work with coffee at origin in Baoshan, exploring how cherry processing, sourcing and roasting shape the cup. My Baoshan Coffee Notebook series turns those lessons into short films.
+
+**FDE · On-site deployment**  
+I work on site with a food producer in Sichuan that operates 16 stores. I mapped how the stores report to headquarters and brought sales progress, task assignments and repeat purchases into one tracking system. A small internal team uses the system. I’m now deploying WorkBuddy agents to connect report collection, exception handling, task assignment and final review.
 
 ### Projects
 
@@ -69,23 +78,16 @@ Touyan means “lead goose.” China’s agriculture and finance ministries laun
 
 As the class learning coordinator at Sun Yat-sen University, I helped nine classmates refine their pitches and organized course materials into 43 modules for 123 participants across two classes. [Course notes (Chinese)](https://course.liupeizhou.com/)
 
+**Yiding Coffee · Mar 2021 – Jan 2026**  
+At 壹丁咖啡 (Yiding Coffee) in Chengdu, I managed café operations, sourcing and marketing. I also coordinated supplies from Yunnan and helped establish a coffee farm and process cherries in Baoshan.
+
+**Project lead for Yiding Coffee at the Chengdu Games**  
+Yiding Coffee was a designated coffee supplier for the Games and the sole coffee brand for the supply operations I managed. I represented Yiding Coffee in discussions with the organizing committee. I turned venue requirements and schedules into an operating plan for our team, coordinated deliveries and resolved issues on site.
+
+[Chengdu 2021 FISU World University Games](https://www.fisu.net/events/chengdu-2021fisu-world-university-games/) · [Xinhua coverage](https://sc.news.cn/20230804/058c40f036db4163bdd145f0ab31da4a/c.html) · [21st Century Business Herald](https://m.21jingji.com/article/20230803/herald/231c8c67f26db81d5409b3e242bbd84b.html)
+
 ### Tools
 
 [Channel Planner](https://workbench.liupeizhou.com/) · [Short Video Checklist](https://checkup.liupeizhou.com/) · [Coffee Price Monitor](https://coffee.liupeizhou.com/) · [Rural Policy Finder](https://tools.liupeizhou.com/sso/policy) · [Course Assistant](https://tools.liupeizhou.com/assistant) · [Five Types of Time](https://time.liupeizhou.com/)
-
-<details>
-<summary>On-site deployment</summary>
-
-For a bakery chain with 16 stores in Nanbu County, Sichuan, I mapped how stores reported sales and how headquarters followed up. I then deployed a birthday cake sales dashboard on site and tested it with sample data.
-
-The dashboard covers store reports, sales progress, tasks and repeat purchases. A separate WorkBuddy prototype uses sample data to demonstrate report collection, exception handling, task assignment and review.
-
-<details>
-<summary>Testing and rollout history</summary>
-
-The bakery stopped using the dashboard after on-site testing. The WorkBuddy prototype is separate from production systems. The proposed 30-day pilot covers four stores.
-
-</details>
-</details>
 
 [Website](https://www.liupeizhou.com/) · WeChat Official Account **RoastAsiaCoffee**
